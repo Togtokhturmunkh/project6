@@ -1,0 +1,17 @@
+/*
+ * ICSI301 Төсөл 5-ын үндсэн хуудасны CSS.
+ *
+ * CSS-ийн класс нэрс нэг глобал нэрийн талбарт (namespace) байдаг тул энд
+ * "icsi301-main-" угтвартай класс нэр ашиглана.
+ */
+
+/* Дээд талын TopBar-ын доор контент далдлагдахаас сэргийлэх зай. */
+.icsi301-main-topbar-buffer {
+  margin-top: 70px;
+}
+
+.icsi301-main-grid-item {
+  height: calc(100vh - 85px);
+  padding: 10px;
+  overflow: auto;
+}

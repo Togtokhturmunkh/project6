@@ -1,0 +1,7 @@
+/*
+ * TopBar компонентын CSS. Класс нэрс "icsi301-topbar-" угтвартай.
+ */
+.icsi301-topbar-appBar {
+  height: 60px;
+  justify-content: center;
+}
